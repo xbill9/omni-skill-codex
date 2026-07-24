@@ -1,0 +1,14 @@
+interface:
+  display_name: "Omni Video"
+  short_description: "Generate and edit videos through MCP"
+  default_prompt: "Use $omni-video to create or iteratively edit a video with the omni-video-agent MCP tools."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "omni-video-agent"
+      description: "Gemini Omni Flash video generation and editing tools"
+      transport: "stdio"
+
+policy:
+  allow_implicit_invocation: true
